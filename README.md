@@ -198,6 +198,10 @@ A data engineering pipeline that processes GitHub activity data and transforms i
 ## 🎓 Certifications & Courses
 
 ### 2026 · In Progress
+<img width="50" height="50" alt="associate-data-practitioner-certification" src="https://github.com/user-attachments/assets/5893a857-b863-4c69-a8b4-79c169868975" />
+
+<img width="50" height="50" alt="aws-certified-cloud-practitioner" src="https://github.com/user-attachments/assets/b70e037a-5110-439b-b4fc-235b7e2148bf" />
+
 
 * [AWS Certified Cloud Practitioner](https://www.credly.com/badges/4bd28769-3d06-4018-8dde-0b518ffda54c)· Amazon
 * [Associate Data Practitioner Certification](https://www.credly.com/badges/08492f62-1208-4503-8c8d-6cc4fb777ac1/public_url)· Google
